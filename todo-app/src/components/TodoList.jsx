@@ -1,0 +1,17 @@
+import TodoItem from "./TodoItem";
+
+function TodoList({ todos, removeTodo }) {
+  return (
+    <ul className="todo-list">
+      {todos.map(todo => (
+        <TodoItem
+          key={todo.id}
+          todo={todo}
+          removeTodo={removeTodo}
+        />
+      ))}
+    </ul>
+  )
+}
+
+export default TodoList;
